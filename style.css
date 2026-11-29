@@ -1,0 +1,29 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: minmax(0px, 1fr) repeat(6, minmax(0, 175px)) minmax(0px, 1fr);
+}
+
+header {
+    grid-column: 1 / 9;
+    background-color: rgba(224, 122, 95, 0.7);
+}
+
+figure {
+    grid-column: 1 / 9;
+    background-color: rgba(230, 57, 70, 0.7);
+}
+
+main {
+    grid-column: 2 / 8;
+    background-color: rgba(42, 157, 143, 0.7);
+}
+
+#divider {
+    grid-column: 2 / 8;
+    background-color: rgba(233, 196, 106, 0.7);
+}
+
+footer {
+    grid-column: 2 / 8;
+    background-color: rgba(255, 0, 110, 0.7);
+}
