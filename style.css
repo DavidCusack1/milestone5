@@ -6,6 +6,40 @@
 header {
     grid-column: 1 / 9;
     background-color: rgba(224, 122, 95, 0.7);
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+header nav img{
+size: auto;
+}
+header nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+ font-size: 5rem;
+  margin-left: 250px;
+  margin-right:120px;
+  margin-bottom: 100px;
+  margin-top: 50px;
+}
+
+nav a {
+  display: block;
+  padding: 18px 22px;
+  color: #E42832;
+  background-color: #FFFFFF;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #0A0909;
+  color: #E42832;
 }
 
 figure {
