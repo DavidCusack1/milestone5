@@ -90,5 +90,8 @@ grid-row: 1/2;
 display: flex;
 justify-content: center;
 gap: 20px;
+font-size: 2rem;
+margin: 20px;
+
 }
 
